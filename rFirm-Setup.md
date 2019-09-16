@@ -21,7 +21,7 @@ following commands:
    * Activate the environment ``conda activate rFirm_env``
    * Install required Python packages in the environment 
    
-     ``conda install cytoolz numpy pandas pyyaml=3.13 psutil``
+     ``conda install cytoolz numpy pandas pyyaml=3.13 psutil scipy``
      
      ``pip install tables orca openmatrix zbox activitysim==0.5.1``
      
